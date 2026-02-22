@@ -1,16 +1,20 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from "@nuxt/ui"
 
+const route = useRoute()
+
 const items: NavigationMenuItem[][] = [
 	[
 		{
 			label: "Dashboard",
 			icon: "i-lucide-house",
-			active: true
+			to: "/"
 		},
 		{
 			label: "Income & Expense",
-			icon: "i-lucide-inbox"
+			icon: "i-lucide-inbox",
+			// icon: "i-lucide-chart-column",
+			to: "/income-expense"
 			// badge: "4"
 		},
 		{
