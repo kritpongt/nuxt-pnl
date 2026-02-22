@@ -63,6 +63,7 @@ defineShortcuts({
 				<!-- <Logo v-if="!collapsed" class="h-5 w-auto shrink-0" /> -->
 				<UIcon name="i-simple-icons-nuxtdotjs" class="size-10 text-primary mx-auto" />
 			</template>
+
 			<template #default="{ collapsed }">
 				<UButton :label="collapsed ? undefined : 'Search...'" icon="i-lucide-search" color="neutral" variant="outline" block :square="collapsed">
 					<template v-if="!collapsed" #trailing>
@@ -75,6 +76,7 @@ defineShortcuts({
 				<UNavigationMenu :collapsed="collapsed" :items="items[0]" orientation="vertical" />
 				<UNavigationMenu :collapsed="collapsed" :items="items[1]" orientation="vertical" class="mt-auto" />
 			</template>
+
 			<template #footer="{ collapsed }">
 				<UButton
 					:avatar="{ src: 'https://github.com/benjamincanac.png' }"
@@ -86,10 +88,6 @@ defineShortcuts({
 				/>
 			</template>
 		</UDashboardSidebar>
-		<UDashboardSidebarCollapse variant="ghost" />
-		<UHeader title="Nuxt UI" />
-		<UContainer>
-			<slot></slot>
-		</UContainer>
+		<slot></slot>
 	</UDashboardGroup>
 </template>
