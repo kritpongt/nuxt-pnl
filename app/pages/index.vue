@@ -9,10 +9,17 @@
 				</template>
 			</UDashboardNavbar>
 
-			<UDashboardNavbar class="h-10">
-				<div>This is Dashboard</div>
-			</UDashboardNavbar>
+			<!-- <UDashboardNavbar :toggle="false" class="h-10">
+				<div>This is index</div>
+			</UDashboardNavbar> -->
+			<UDashboardToolbar>
+				<template #left>
+					<div>This is index</div>
+				</template>
+			</UDashboardToolbar>
+		</template>
 
+		<template #body>
 			<UContainer>
 				<div>hello</div>
 			</UContainer>

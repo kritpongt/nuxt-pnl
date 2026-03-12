@@ -1,39 +1,39 @@
 <script setup lang="ts">
-import type { NavigationMenuItem } from "@nuxt/ui"
+import type { NavigationMenuItem } from '@nuxt/ui'
 
 const route = useRoute()
 
 const items: NavigationMenuItem[][] = [
 	[
 		{
-			label: "Dashboard",
-			icon: "i-lucide-house",
-			to: "/"
+			label: 'Dashboard',
+			icon: 'i-lucide-house',
+			to: '/'
 		},
 		{
-			label: "Income & Expense",
-			icon: "i-lucide-inbox",
+			label: 'Income & Expense',
+			icon: 'i-lucide-inbox',
 			// icon: "i-lucide-chart-column",
-			to: "/income-expense"
+			to: '/income-expenses'
 			// badge: "4"
 		},
 		{
-			label: "Projects",
-			icon: "i-lucide-users"
+			label: 'Projects',
+			icon: 'i-lucide-users'
 		},
 		{
-			label: "Settings",
-			icon: "i-lucide-settings",
+			label: 'Settings',
+			icon: 'i-lucide-settings',
 			defaultOpen: false,
 			children: [
 				{
-					label: "General"
+					label: 'General'
 				},
 				{
-					label: "Members"
+					label: 'Members'
 				},
 				{
-					label: "Notifications"
+					label: 'Notifications'
 				}
 			]
 		}
@@ -69,7 +69,14 @@ defineShortcuts({
 			</template>
 
 			<template #default="{ collapsed }">
-				<UButton :label="collapsed ? undefined : 'Search...'" icon="i-lucide-search" color="neutral" variant="outline" block :square="collapsed">
+				<UButton
+					:label="collapsed ? undefined : 'Search...'"
+					icon="i-lucide-search"
+					color="neutral"
+					variant="outline"
+					block
+					:square="collapsed"
+				>
 					<template v-if="!collapsed" #trailing>
 						<div class="flex items-center gap-0.5 ms-auto">
 							<UKbd value="meta" variant="subtle" />
